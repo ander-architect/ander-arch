@@ -685,46 +685,116 @@ footer{
 </section>
 
 </main>
+<style>
+.projects{
+  padding:110px 0;
+  border-top:1px solid var(--line);
+}
+
+.projects h2{
+  margin:0 0 50px;
+  font-size:14px;
+  letter-spacing:.18em;
+  font-weight:500;
+}
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+
+.project-card{
+  min-width:0;
+}
+
+.project-card img{
+  display:block;
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  background:#ddd;
+}
+
+.project-title{
+  margin-top:18px;
+  font-size:20px;
+  font-weight:600;
+  letter-spacing:-.02em;
+}
+
+.project-card p{
+  margin:10px 0 0;
+  max-width:360px;
+  font-size:14px;
+  line-height:1.6;
+  color:var(--gray);
+}
+
+@media(max-width:800px){
+  .projects{
+    padding:70px 0;
+  }
+
+  .project-grid{
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+
+  .project-card img{
+    height:220px;
+  }
+
+  .project-title{
+    font-size:16px;
+  }
+}
+
+@media(max-width:520px){
+  .project-grid{
+    grid-template-columns:1fr;
+  }
+
+  .project-card img{
+    height:260px;
+  }
+}
+</style>
+
 <section class="projects">
 
-<h2>PROJECTS</h2>
+  <h2>PROJECTS</h2>
 
-<div class="project-grid">
+  <div class="project-grid">
 
-<div class="project-card">
-<img src="cover1767517421748.jpg" alt="Architecture project">
-<div class="project-title">
-GEODOM SYSTEM
-</div>
-<p>
-Модульна геодезична архітектура. 
-Конструктивна система з дерева та металевих вузлів.
-</p>
-</div>
+    <div class="project-card">
+      <img src="cover1767517421748.jpg" alt="GEODOM">
+      <div class="project-title">GEODOM SYSTEM</div>
+      <p>
+        Модульна геодезична архітектура.
+        Конструктивна система з дерева та металевих вузлів.
+      </p>
+    </div>
 
+    <div class="project-card">
+      <img src="dfractal2.jpg" alt="FRACTAL SPACE">
+      <div class="project-title">FRACTAL SPACE</div>
+      <p>
+        Геометрія, фрактальні структури та природні форми
+        в сучасній архітектурі.
+      </p>
+    </div>
 
-<div class="project-card">
-<img src="dfractal2.jpg" alt="Fractal architecture">
-<div class="project-title">
-FRACTAL SPACE
-</div>
-<p>
-Геометрія, фрактальні структури та природні форми в сучасній архітектурі.
-</p>
-</div>
+    <div class="project-card">
+      <img src="gg1.jpg" alt="FUTURE FORM">
+      <div class="project-title">FUTURE FORM</div>
+      <p>
+        Авторські концепції будівель від ідеї
+        до конструктивної системи.
+      </p>
+    </div>
 
-
-<div class="project-card">
-<img src="gg1.jpg" alt="Concept architecture">
-<div class="project-title">
-FUTURE FORM
-</div>
-<p>
-Авторські концепції будівель від ідеї до конструктивної системи.
-</p>
-</div>
-
-</div>
+  </div>
 
 </section>
 
